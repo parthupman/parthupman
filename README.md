@@ -33,10 +33,3 @@ Parth Upman, Shreyank N. Gowda
 An oversampling method for imbalanced data that keeps a synthetic sample only where its neighbourhood is reliable,
 and falls back to duplicating real minority samples in noisy regions. It achieves the best average AUC-ROC and
 Macro-F1 among the compared methods on 30 imbalanced datasets.
-
-**[Learning Dynamics-Aware Training for Long-Tailed Medical Imaging](https://github.com/parthupman/learning-dynamics-aware-training)**  
-Parth Upman  
-🎓 MSc dissertation, University of Nottingham · 2026 · [Code](https://github.com/parthupman/learning-dynamics-aware-training)
-
-A closed-loop training method that reweights each class's loss based on how fast the model is learning it.
-It reaches 84.0% on ISIC2018 in 50 epochs, against 200 to 1,000 epochs for prior methods.
