@@ -2,7 +2,8 @@
 
 # Parth Upman
 
-### AI Engineer · MSc Computer Science, University of Nottingham
+### Machine Learning Researcher
+**Security & Uncertainty in Machine Learning**
 
 `Machine Unlearning · Memorization & Privacy · Membership Inference · Prompt-Injection & Jailbreak Defense · Concept Erasure · Conformal Prediction`
 
