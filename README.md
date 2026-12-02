@@ -26,9 +26,9 @@ Training-free concept erasure for Stable Diffusion. CARE edits the cross-attenti
 that accounts for a small set of concepts that must be kept, so removing one concept leaves related ones intact.
 It causes 20% less collateral damage than the previous state of the art (AdaVD) at the same inference cost.
 
-**[QC-SMOTE: Quality-Controlled SMOTE for Imbalanced Classification](https://doi.org/10.1016/j.neucom.2026.135492)**  
+**[QC-SMOTE: Quality-Controlled SMOTE for Imbalanced Classification](https://www.sciencedirect.com/science/article/pii/S0925231226028900)**  
 Parth Upman, Shreyank N. Gowda  
-📄 Published in *Neurocomputing* · [Code](https://github.com/parthupman/QC-SMOTE)
+📄 Published in [*Neurocomputing*](https://www.sciencedirect.com/science/article/pii/S0925231226028900) · [Code](https://github.com/parthupman/QC-SMOTE)
 
 An oversampling method for imbalanced data that keeps a synthetic sample only where its neighbourhood is reliable,
 and falls back to duplicating real minority samples in noisy regions. It achieves the best average AUC-ROC and
