@@ -4,8 +4,8 @@
 
 ### AI Engineer · MSc Computer Science, University of Nottingham
 
-I build machine learning systems and publish research on AI safety and privacy.  
-My work bridges machine learning engineering and AI safety research —<br/>
+I build machine learning systems and publish research on LLM safety and privacy.  
+My work bridges machine learning engineering and LLM safety research —<br/>
 building systems that hold up in practice, and finding where models break and how to fix them.
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=D3VJq6oAAAAJ&hl=en)
