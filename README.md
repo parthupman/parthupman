@@ -5,8 +5,8 @@
 ### AI Engineer · MSc Computer Science, University of Nottingham
 
 I build machine learning systems and publish research on AI safety and privacy.  
-My work focuses on machine unlearning: removing knowledge from trained models, then checking<br/>
-that it is really gone, that nothing else broke, and that it does not come back.
+My work spans machine unlearning, AI control and monitoring, prompt-injection and jailbreak defense,<br/>
+reward hacking, membership-inference auditing, and adaptive red-teaming.
 
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=D3VJq6oAAAAJ&hl=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/parthupman)
